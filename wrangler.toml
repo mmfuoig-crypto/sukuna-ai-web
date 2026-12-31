@@ -1,5 +1,5 @@
-name = "sukuna-ai"
-main = "worker.js"
+name = "sukuna-ai-web"
+main = "./worker.js"
 compatibility_date = "2026-12-31"
 
 [assets]
@@ -9,4 +9,4 @@ run_worker_first = ["/api/*"]
 
 [[services]]
 binding = "CORE"
-service = "Sukuna AI One"
+service = "sukuna-ai-one"
