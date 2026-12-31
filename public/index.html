@@ -2,33 +2,26 @@
 <html lang="ar" dir="rtl">
 <head>
 <meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<meta name="theme-color" content="#090d18"><title>SUKUNA AI BETA</title><link rel="stylesheet" href="/style.css">
+<meta name="theme-color" content="#090d18"><title>SUKUNA AI</title>
+<link rel="stylesheet" href="/style.css">
 </head>
 <body>
 <header><div class="brand">SUKUNA <span>AI</span><small>BETA</small></div><div id="status">غير مسجل</div></header>
 <main>
 <section id="auth" class="panel">
-<h1>مرحبًا بك في SUKUNA AI</h1><p>أنشئ حسابك أو سجّل الدخول بالبريد الإلكتروني.</p>
+<h1>مرحبًا بك في SUKUNA AI</h1>
+<p>سجّل الدخول أو أنشئ حسابًا بالبريد الإلكتروني.</p>
 <label>البريد الإلكتروني<input id="email" type="email" autocomplete="email" placeholder="name@example.com"></label>
-<label>كلمة المرور<input id="password" type="password" autocomplete="current-password" minlength="10" placeholder="10 أحرف على الأقل"></label>
+<label>كلمة المرور<input id="password" type="password" minlength="10" autocomplete="current-password" placeholder="10 أحرف على الأقل"></label>
 <div class="actions"><button id="register">إنشاء حساب</button><button id="login" class="secondary">تسجيل الدخول</button></div>
 <p id="authmsg" class="msg"></p>
 </section>
 <section id="app" class="panel hidden">
-<div class="toolbar"><h1>محادثة جديدة</h1><button id="logout" class="secondary">خروج</button></div>
-<div class="settings">
-<label>وضع التشغيل<select id="mode"><option value="auto">تلقائي</option><option value="manual">يدوي</option></select></label>
-<label>النموذج<select id="model"></select></label>
-</div>
-<div id="messages" class="messages"><p class="muted">ابدأ بكتابة سؤالك. الوضع التلقائي يختار مزودًا متاحًا، واليدوي يتيح اختيار النموذج.</p></div>
+<div class="toolbar"><h1>محادثة جديدة</h1><button id="logout" class="secondary">تسجيل الخروج</button></div>
+<div class="settings"><label>المزود<select id="provider"></select></label><label>النموذج<select id="model"></select></label></div>
+<div id="messages" class="messages"><p class="muted">ابدأ محادثتك مع SUKUNA AI.</p></div>
 <textarea id="prompt" rows="4" placeholder="اكتب رسالتك هنا..."></textarea>
 <button id="send">إرسال</button><p id="chatmsg" class="msg"></p>
-<hr>
-<h2>مفاتيح API الخاصة بك</h2>
-<p class="muted">تُحفظ مشفرة في الخادم. لا تشارك مفاتيحك مع أي شخص.</p>
-<div class="keyrow"><input id="keyprovider" placeholder="المزود مثل openai أو gemini"><input id="keyname" placeholder="اسم المفتاح (اختياري)"></div>
-<input id="apikey" type="password" placeholder="ألصق مفتاح API هنا">
-<button id="savekey" class="secondary">حفظ المفتاح</button><div id="keys"></div>
 </section>
 </main>
 <script src="/app.js"></script>
